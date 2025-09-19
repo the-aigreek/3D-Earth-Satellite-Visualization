@@ -1,0 +1,16 @@
+{
+  "name": "3d-earth-satellites",
+  "version": "1.0.0",
+  "description": "A project for visualizing satellites revolving around a 3D Earth globe using Cesium.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build step not defined'"
+  },
+  "dependencies": {
+    "cesium": "^1.133.0",
+    "satellite.js": "^1.3.0"
+  },
+  "author": "",
+  "license": "ISC"
+}

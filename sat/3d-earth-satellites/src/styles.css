@@ -1,0 +1,22 @@
+html, body, #cesiumContainer {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#topBar {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+}
+
+#status {
+  font-size: 13px;
+  color: #333;
+}
